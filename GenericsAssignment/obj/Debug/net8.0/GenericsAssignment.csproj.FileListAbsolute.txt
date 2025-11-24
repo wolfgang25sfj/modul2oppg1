@@ -1,12 +1,13 @@
-C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.AssemblyInfoInputs.cache
-C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.AssemblyInfo.cs
-C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.csproj.CoreCompileInputs.cache
 C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.exe
 C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.deps.json
 C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.runtimeconfig.json
 C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.dll
 C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.pdb
+C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.AssemblyInfoInputs.cache
+C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.AssemblyInfo.cs
+C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.csproj.CoreCompileInputs.cache
+C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.sourcelink.json
 C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.dll
 C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\refint\GenericsAssignment.dll
 C:\Users\wolfg\Desktop\modul2oppg1\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.pdb

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GenericsAssignment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+824e46803030e807ccfdb62a8a62404d0f67d8ad")]
 [assembly: System.Reflection.AssemblyProductAttribute("GenericsAssignment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GenericsAssignment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
